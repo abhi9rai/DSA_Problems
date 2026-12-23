@@ -200,6 +200,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/abhi9rai/DSA_Problems/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/abhi9rai/DSA_Problems/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/abhi9rai/DSA_Problems/tree/master/2088-count-fertile-pyramids-in-a-land) |
+| [2262-total-appeal-of-a-string](https://github.com/abhi9rai/DSA_Problems/tree/master/2262-total-appeal-of-a-string) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/abhi9rai/DSA_Problems/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/abhi9rai/DSA_Problems/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/abhi9rai/DSA_Problems/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
@@ -376,6 +377,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/abhi9rai/DSA_Problems/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/abhi9rai/DSA_Problems/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/abhi9rai/DSA_Problems/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2262-total-appeal-of-a-string](https://github.com/abhi9rai/DSA_Problems/tree/master/2262-total-appeal-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/abhi9rai/DSA_Problems/tree/master/2301-match-substring-after-replacement) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/abhi9rai/DSA_Problems/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/abhi9rai/DSA_Problems/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -413,6 +415,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1189-maximum-number-of-balloons](https://github.com/abhi9rai/DSA_Problems/tree/master/1189-maximum-number-of-balloons) |
 | [1202-smallest-string-with-swaps](https://github.com/abhi9rai/DSA_Problems/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/abhi9rai/DSA_Problems/tree/master/1357-apply-discount-every-n-orders) |
+| [2262-total-appeal-of-a-string](https://github.com/abhi9rai/DSA_Problems/tree/master/2262-total-appeal-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/abhi9rai/DSA_Problems/tree/master/2301-match-substring-after-replacement) |
 | [2747-count-zero-request-servers](https://github.com/abhi9rai/DSA_Problems/tree/master/2747-count-zero-request-servers) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/abhi9rai/DSA_Problems/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
