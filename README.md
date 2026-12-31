@@ -895,6 +895,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0743-network-delay-time](https://github.com/abhi9rai/DSA_Problems/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/abhi9rai/DSA_Problems/tree/master/0785-is-graph-bipartite) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/abhi9rai/DSA_Problems/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1791-find-center-of-star-graph](https://github.com/abhi9rai/DSA_Problems/tree/master/1791-find-center-of-star-graph) |
 | [2076-process-restricted-friend-requests](https://github.com/abhi9rai/DSA_Problems/tree/master/2076-process-restricted-friend-requests) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/abhi9rai/DSA_Problems/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Graph Coloring
